@@ -1,0 +1,26 @@
+<html>
+<head>
+	<h1>Practice 2</h1>
+<style>
+p.ex{
+	border-style: solid;
+	border-width: medium;
+}
+</style>
+<script>
+function updateC(){
+	let t=document.getElementById("c").value;
+	document.getElementById("example").style.color=t;
+	//document.getElementById("example").style.border=t;
+}
+</script>
+</head>
+<body>
+	<A HREF="index.html">return</A><br><br>
+
+	<label for="c">color:</label><br>
+	<input type="text", id="c", value="", placeholder="#rrggbb">
+	<button onclick="updateC();">update</button><br><br>
+	<p class="ex" id="example">text</p>
+</body>
+</html>

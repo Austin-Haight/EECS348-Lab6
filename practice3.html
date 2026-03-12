@@ -1,0 +1,26 @@
+<html>
+<head>
+<script>
+function verify(){
+ let p1=document.getElementById("pass1").value;
+ let p2=document.getElementById("pass2").value;
+ if(p1.length<8){
+  document.getElementById("out").innerText="password is too short";
+ }else if(p1!=p2){
+  document.getElementById("out").innerText="entries do not match";
+ }else{
+  document.getElementById("out").innerText="passwords matched";
+ }
+}
+</script>
+</head>
+<body>
+ <A HREF="index.html">return</A><br>
+ <label for="pass1">enter password:</label><br>
+ <input type="text", id="pass1", value=""><br>
+ <label for="pass2">repeat password:</label><br>
+ <input type="text", id="pass2", value=""><br>
+ <button onclick="verify();">verify</button><br><br>
+ <p id="out"><p>
+</body>
+</html>
